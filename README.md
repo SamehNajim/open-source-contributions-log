@@ -1,6 +1,6 @@
 # Open-source contributions log
 
-A record of open-source work by [Sameh Najim](https://github.com/SamehMohamedEl-Sayed). Each entry links to its
+A record of open-source work by [Sameh Najim](https://github.com/SamehNajim). Each entry links to its
 source, so every status can be checked on GitHub.
 
 ## Pull requests
@@ -37,7 +37,7 @@ None yet.
 - **Repeat a test before you call it stable.** The first version of the YARP test passed on most runs and failed once
   in 500, because it polled a list that another thread was changing. A semaphore signal removed the race.
 - **Check what a counter counts.** EF Core's `ReadCount` leaves out the child readers of a split query. A test in
-  [dotnet-failure-modes](https://github.com/SamehMohamedEl-Sayed/dotnet-failure-modes) failed because of it, and now
+  [dotnet-failure-modes](https://github.com/SamehNajim/dotnet-failure-modes) failed because of it, and now
   replays each command and counts the rows directly.
 
 ## Status values
