@@ -8,6 +8,8 @@ source, so every status can be checked on GitHub.
 | Date | Repository | Change | Status |
 | --- | --- | --- | --- |
 | 2026-12-29 | [dotnet/yarp](https://github.com/dotnet/yarp) | [#3099 Use TimeProvider for the delays in Limiter.WaitAsync](https://github.com/dotnet/yarp/pull/3099) | Submitted, waiting for the CLA and a review |
+| 2026-12-29 | [dotnet/docs](https://github.com/dotnet/docs) | [#57301 Correct how to update a distributed cache value](https://github.com/dotnet/docs/pull/57301) | Submitted, waiting for a review |
+| 2026-12-29 | [dotnet/docs](https://github.com/dotnet/docs) | [#57302 Correct closed-channel, back pressure, and capacity statements in the Channels article](https://github.com/dotnet/docs/pull/57302) | Submitted, waiting for a review |
 
 ## Issues investigated
 
@@ -30,6 +32,9 @@ None yet.
   `TimeProvider`. Without it, code that looks testable still waits for real time.
 - **Repeat a test before you call it stable.** The first version of the YARP test passed on most runs and failed once
   in 500, because it polled a list that another thread was changing. A semaphore signal removed the race.
+- **Check what a counter counts.** EF Core's `ReadCount` leaves out the child readers of a split query. A test in
+  [dotnet-failure-modes](https://github.com/SamehMohamedEl-Sayed/dotnet-failure-modes) failed because of it, and now
+  replays each command and counts the rows directly.
 
 ## Status values
 
