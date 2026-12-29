@@ -7,6 +7,8 @@ source, so every status can be checked on GitHub.
 
 | Date | Repository | Change | Status |
 | --- | --- | --- | --- |
+| 2026-12-29 | [npgsql/npgsql](https://github.com/npgsql/npgsql) | [#6829 Abort two-phase commit when the transaction has failed](https://github.com/npgsql/npgsql/pull/6829) | Submitted, waiting for a review |
+| 2026-12-29 | [DapperLib/Dapper](https://github.com/DapperLib/Dapper) | [#2331 Read unsigned columns into signed and floating-point members correctly](https://github.com/DapperLib/Dapper/pull/2331) | Submitted, waiting for the CLA and a review |
 | 2026-12-29 | [dotnet/yarp](https://github.com/dotnet/yarp) | [#3099 Use TimeProvider for the delays in Limiter.WaitAsync](https://github.com/dotnet/yarp/pull/3099) | Submitted, waiting for the CLA and a review |
 | 2026-12-29 | [dotnet/docs](https://github.com/dotnet/docs) | [#57301 Correct how to update a distributed cache value](https://github.com/dotnet/docs/pull/57301) | Submitted, waiting for a review |
 | 2026-12-29 | [dotnet/docs](https://github.com/dotnet/docs) | [#57302 Correct closed-channel, back pressure, and capacity statements in the Channels article](https://github.com/dotnet/docs/pull/57302) | Submitted, waiting for a review |
@@ -15,6 +17,8 @@ source, so every status can be checked on GitHub.
 
 | Date | Issue | Finding | Outcome |
 | --- | --- | --- | --- |
+| 2026-12-29 | [npgsql/npgsql#6641](https://github.com/npgsql/npgsql/issues/6641) | PostgreSQL answers `PREPARE TRANSACTION` on a failed transaction with `ROLLBACK`, not an error, so other participants could commit alone | Reproduced, pull request submitted |
+| 2026-12-29 | [DapperLib/Dapper#753](https://github.com/DapperLib/Dapper/issues/753) | A `uint` column above `int.MaxValue` becomes negative in a `long` member. Closed in 2017 as not reproducible | Reproduced, pull request submitted |
 | 2026-12-29 | [dotnet/yarp#1357](https://github.com/dotnet/yarp/issues/1357) | `Limiter.WaitAsync` ignored its `TimeProvider`, so two tests measured real time and were skipped as flaky | Commented, pull request submitted |
 | 2026-12-29 | [rabbitmq/rabbitmq-dotnet-client#2212](https://github.com/rabbitmq/rabbitmq-dotnet-client/issues/2212) | `BasicGet` uses the same context extractor as deliveries, which replaces the caller's baggage | Read the source only. Not reproduced, nothing submitted |
 
