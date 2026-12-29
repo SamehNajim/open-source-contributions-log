@@ -1,2 +1,45 @@
-# open-source-contributions-log
-Record of my open-source work: issues investigated, pull requests and their real status
+# Open-source contributions log
+
+A record of open-source work by [Sameh Najim](https://github.com/SamehMohamedEl-Sayed). Each entry links to its
+source, so every status can be checked on GitHub.
+
+## Pull requests
+
+| Date | Repository | Change | Status |
+| --- | --- | --- | --- |
+| 2026-12-29 | [dotnet/yarp](https://github.com/dotnet/yarp) | [#3099 Use TimeProvider for the delays in Limiter.WaitAsync](https://github.com/dotnet/yarp/pull/3099) | Submitted, waiting for the CLA and a review |
+
+## Issues investigated
+
+| Date | Issue | Finding | Outcome |
+| --- | --- | --- | --- |
+| 2026-12-29 | [dotnet/yarp#1357](https://github.com/dotnet/yarp/issues/1357) | `Limiter.WaitAsync` ignored its `TimeProvider`, so two tests measured real time and were skipped as flaky | Commented, pull request submitted |
+| 2026-12-29 | [rabbitmq/rabbitmq-dotnet-client#2212](https://github.com/rabbitmq/rabbitmq-dotnet-client/issues/2212) | `BasicGet` uses the same context extractor as deliveries, which replaces the caller's baggage | Read the source only. Not reproduced, nothing submitted |
+
+## Code reviews
+
+None yet.
+
+## Discussions
+
+None yet.
+
+## Notes
+
+- **A clock abstraction only helps if every delay uses it.** `Task.Delay` has an overload that takes a
+  `TimeProvider`. Without it, code that looks testable still waits for real time.
+- **Repeat a test before you call it stable.** The first version of the YARP test passed on most runs and failed once
+  in 500, because it polled a list that another thread was changing. A semaphore signal removed the race.
+
+## Status values
+
+| Status | Meaning |
+| --- | --- |
+| Prepared | The change exists but has not been published |
+| Approved | Ready to publish |
+| Submitted | The pull request, review or comment is public |
+| Accepted | A maintainer approved it |
+| Merged | GitHub shows it as merged |
+| Closed | Closed without a merge |
+
+Planned work is not listed.
