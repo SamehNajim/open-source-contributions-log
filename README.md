@@ -9,9 +9,11 @@ source, so every status can be checked on GitHub.
 | --- | --- | --- | --- |
 | 2026-12-29 | [npgsql/npgsql](https://github.com/npgsql/npgsql) | [#6829 Abort two-phase commit when the transaction has failed](https://github.com/npgsql/npgsql/pull/6829) | Submitted, waiting for a review |
 | 2026-12-29 | [DapperLib/Dapper](https://github.com/DapperLib/Dapper) | [#2331 Read unsigned columns into signed and floating-point members correctly](https://github.com/DapperLib/Dapper/pull/2331) | Submitted, waiting for the CLA and a review |
-| 2026-12-29 | [dotnet/yarp](https://github.com/dotnet/yarp) | [#3099 Use TimeProvider for the delays in Limiter.WaitAsync](https://github.com/dotnet/yarp/pull/3099) | Submitted, waiting for the CLA and a review |
+| 2026-12-29 | [dotnet/yarp](https://github.com/dotnet/yarp) | [#3099 Use TimeProvider for the delays in Limiter.WaitAsync](https://github.com/dotnet/yarp/pull/3099) | Submitted, waiting for a review |
 | 2026-12-29 | [dotnet/docs](https://github.com/dotnet/docs) | [#57301 Correct how to update a distributed cache value](https://github.com/dotnet/docs/pull/57301) | Submitted, waiting for a review |
 | 2026-12-29 | [dotnet/docs](https://github.com/dotnet/docs) | [#57302 Correct closed-channel, back pressure, and capacity statements in the Channels article](https://github.com/dotnet/docs/pull/57302) | Submitted, waiting for a review |
+| 2026-12-29 | [dotnet/docs](https://github.com/dotnet/docs) | [#57305 Fix the CA3005 guidance and add an escaping example](https://github.com/dotnet/docs/pull/57305) | Submitted, waiting for a review |
+| 2026-12-29 | [dotnet/docs](https://github.com/dotnet/docs) | [#57306 Correct why CA1052 recommends the static modifier](https://github.com/dotnet/docs/pull/57306) | Submitted, waiting for a review |
 
 ## Issues investigated
 
@@ -21,6 +23,9 @@ source, so every status can be checked on GitHub.
 | 2026-12-29 | [DapperLib/Dapper#753](https://github.com/DapperLib/Dapper/issues/753) | A `uint` column above `int.MaxValue` becomes negative in a `long` member. Closed in 2017 as not reproducible | Reproduced, pull request submitted |
 | 2026-12-29 | [dotnet/yarp#1357](https://github.com/dotnet/yarp/issues/1357) | `Limiter.WaitAsync` ignored its `TimeProvider`, so two tests measured real time and were skipped as flaky | Commented, pull request submitted |
 | 2026-12-29 | [rabbitmq/rabbitmq-dotnet-client#2212](https://github.com/rabbitmq/rabbitmq-dotnet-client/issues/2212) | `BasicGet` uses the same context extractor as deliveries, which replaces the caller's baggage | Read the source only. Not reproduced, nothing submitted |
+| 2026-12-29 | [dotnet/docs#27758](https://github.com/dotnet/docs/issues/27758) | The Visual Basic example for CA3005 did not compile, and the page had no example of a fix | Compiled the old and new samples, pull request submitted |
+| 2026-12-29 | [dotnet/docs#28632](https://github.com/dotnet/docs/issues/28632) | The CA1052 page explained `static` with the reason for `sealed` | Checked against the analyzers, pull request submitted |
+| 2026-12-29 | [dotnet/Open-XML-SDK#2184](https://github.com/dotnet/Open-XML-SDK/issues/2184) | `WriteElementAsync` drops the children and text of an element without an error | Reproduced, fix prepared. Asked the reporter first, because they have a fix of their own |
 
 ## Code reviews
 
