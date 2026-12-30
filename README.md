@@ -14,6 +14,11 @@ source, so every status can be checked on GitHub.
 | 2026-12-29 | [dotnet/docs](https://github.com/dotnet/docs) | [#57302 Correct closed-channel, back pressure, and capacity statements in the Channels article](https://github.com/dotnet/docs/pull/57302) | Submitted, waiting for a review |
 | 2026-12-29 | [dotnet/docs](https://github.com/dotnet/docs) | [#57305 Fix the CA3005 guidance and add an escaping example](https://github.com/dotnet/docs/pull/57305) | Submitted, waiting for a review |
 | 2026-12-29 | [dotnet/docs](https://github.com/dotnet/docs) | [#57306 Correct why CA1052 recommends the static modifier](https://github.com/dotnet/docs/pull/57306) | Submitted, waiting for a review |
+| 2026-12-30 | [dotnet/docs](https://github.com/dotnet/docs) | [#57309 Fix the CA2215 example so that TypeB always calls the base Dispose](https://github.com/dotnet/docs/pull/57309) | Submitted, waiting for a review |
+| 2026-12-30 | [FluentValidation/FluentValidation](https://github.com/FluentValidation/FluentValidation) | [#2384 Fix test helper matching a parent collection for errors in nested collections](https://github.com/FluentValidation/FluentValidation/pull/2384) | Submitted, waiting for a review |
+| 2026-12-30 | [dotnet/EntityFramework.Docs](https://github.com/dotnet/EntityFramework.Docs) | [#5617 Fix the ambient transaction sample in the connection resiliency article](https://github.com/dotnet/EntityFramework.Docs/pull/5617) | Submitted, waiting for a review |
+| 2026-12-30 | [dotnetcore/CAP](https://github.com/dotnetcore/CAP) | [#1831 Persist retry count in the in-memory storage](https://github.com/dotnetcore/CAP/pull/1831) | Submitted, waiting for a review |
+| 2026-12-30 | [rabbitmq/rabbitmq-website](https://github.com/rabbitmq/rabbitmq-website) | [#2769 Update the .NET examples in the AMQP 0-9-1 guides to the 7.x client API](https://github.com/rabbitmq/rabbitmq-website/pull/2769) | Submitted, waiting for a review |
 
 ## Issues investigated
 
@@ -26,6 +31,7 @@ source, so every status can be checked on GitHub.
 | 2026-12-29 | [dotnet/docs#27758](https://github.com/dotnet/docs/issues/27758) | The Visual Basic example for CA3005 did not compile, and the page had no example of a fix | Compiled the old and new samples, pull request submitted |
 | 2026-12-29 | [dotnet/docs#28632](https://github.com/dotnet/docs/issues/28632) | The CA1052 page explained `static` with the reason for `sealed` | Checked against the analyzers, pull request submitted |
 | 2026-12-29 | [dotnet/Open-XML-SDK#2184](https://github.com/dotnet/Open-XML-SDK/issues/2184) | `WriteElementAsync` drops the children and text of an element without an error | Reproduced, fix prepared. Asked the reporter first, because they have a fix of their own |
+| 2026-12-30 | [dotnet/docs#27818](https://github.com/dotnet/docs/issues/27818) | The CA2215 sample described as correct skips the base class cleanup on `Dispose()` | Ran the old and new samples in C# and Visual Basic, pull request submitted |
 
 ## Code reviews
 
